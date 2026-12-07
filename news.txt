@@ -6,4 +6,4 @@ Welcome to CSMP Client!
 - New menu button in the top right
 - Text me if you want to change anything!
 
-If you rname is Neo, sybau
+This is a BETA version of CSMP Client
