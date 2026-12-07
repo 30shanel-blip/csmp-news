@@ -1,0 +1,8 @@
+server=157.85.88.125:23826
+
+Welcome to CSMP Client!
+
+- Friends system: press H in a world
+- New menu button in the top right
+- GUI has been updated
+    - Server status button added along with graphic changes
