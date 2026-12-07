@@ -5,3 +5,5 @@ Welcome to CSMP Client!
 - Friends system: press H in a world
 - New menu button in the top right
 - Text me if you want to change anything!
+
+If you rname is Neo, sybau
